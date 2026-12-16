@@ -220,3 +220,6 @@ __marimo__/
 
 .streamlit/secrets.toml
 todo.md
+# personal mentorship notes (keep out of public repo)
+CLAUDE.md
+AGENTIC_ROAD.md
